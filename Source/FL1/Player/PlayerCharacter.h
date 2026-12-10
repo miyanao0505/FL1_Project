@@ -12,7 +12,7 @@ struct FInputActionValue;
 
 //DECLARE_LOG_CATEGORY_EXTERN(LogTemplateCharacter, Log, All);
 
-UCLASS(Abstract)
+UCLASS()
 class FL1_API APlayerCharacter : public ACharacter
 {
 	GENERATED_BODY()

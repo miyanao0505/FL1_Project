@@ -11,8 +11,8 @@ class UUserWidget;
 /// 三人称視点のゲーム用の基本的なPlayerControllerクラス
 /// 入力マッピングを管理する
 /// </summary>
-UCLASS(abstract)
-class AMyPlayerController : public APlayerController
+UCLASS()
+class FL1_API AMyPlayerController : public APlayerController
 {
 	GENERATED_BODY()
 	
